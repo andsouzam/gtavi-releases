@@ -1,15 +1,16 @@
-# GTAVI — AndCity Nativo (Releases)
+# GTAVI — AndCity (Releases)
 
-Repositório oficial de distribuição de binários e atualizações do **GTAVI (AndCity Nativo)** em modo *Click-and-Play*.
+Repositório oficial de distribuição de binários e atualizações do **GTAVI (AndCity)** em modo *Click-and-Play*.
 
 > [!IMPORTANT]
-> Este pacote contém apenas o executável launcher (`GTAVI.exe`), os binários nativos, mods integrados e runtimes gráficos necessários. **Nenhum arquivo original do jogo (~209 GB) está incluído.** Na primeira execução, basta apontar a pasta onde está `game_scarlett_master.exe`.
+> Este pacote contém apenas o executável launcher (`GTAVI.exe`), os binários nativos, mods integrados e runtimes gráficos necessários. **Nenhum arquivo original do jogo (~209 GB) está incluído.** Basta colocar a pasta `game` dentro de `AndCity` (`C:\Games\AndCity\game`) ou apontar onde está `game_scarlett_master.exe` na primeira inicialização.
 
 ---
 
 ## Principais Recursos
 
-- **`GTAVI.exe` Unificado + Auto-Update:** Ao iniciar, verifica rapidamente se há uma versão mais nova publicada aqui no GitHub (`SHA-256` verificado), permitindo atualizar preservando seus saves e configurações em `home\`.
+- **`GTAVI.exe` Unificado + Auto-Update:** Ponto único de entrada (sem precisar de `.cmd` externos). Detecta automaticamente `AndCity\game` (ou `AndCity\game\scarlet`), prepara configurações, VC++ Runtime, primeira inicialização nativa e verifica atualizações no GitHub (`SHA-256` verificado), preservando `home\` e saves intactos.
+- **Chuva e Clima Dinâmico Ativados por Padrão:** Correções de chuva caindo no modo livre (`rain.rs` / `weather = rain`), alcance de neblina (`rain_range`) e progressão sazonal dinâmica (`weather.rs`) ligadas nativamente para todos.
 - **Fluxo Integrado no Menu de Pausa:** `Menu AndCity`, `Mapa de Leonida` e `Conquistas` abrem diretamente sobre o Menu de Pausa e retornam à pausa ao fechar (`Esc` / `B`), além da opção nativa **Sair do jogo** na aba *Jogo*.
 - **Mapa Interativo de Leonida:** Aba `Mapa` no menu `F1` e atalho no Menu de Pausa com **11.084 pontos de interesse**, **GPS ao vivo** e **teleporte**.
 - **Mod Homestead v0.5.0 Nativo:** Compre casas, apartamentos, garagens, docas, oficinas e decore interiores (`H` a pé ou `L3 + R3` no controle).
