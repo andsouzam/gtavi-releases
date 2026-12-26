@@ -1,0 +1,83 @@
+# Créditos, Projetos Base e Licenças — GTAVI (AndCity Nativo)
+
+O **GTAVI (AndCity Nativo)** é construído em cima do **Darner** e suas atualizações como **base principal**, reunindo e adaptando recursos de diversos projetos abertos e mods criados pela comunidade. Todos os arquivos originais do jogo ficam fora deste pacote; abaixo estão os créditos completos de cada projeto envolvido.
+
+---
+
+## 1. Base Principal & Compatibilidade Nativa
+
+- **Darner** — *Base principal do projeto e suas atualizações*
+  - Repositório: `https://git.gtahub.st/TrustNo1/Darner`
+  - Licença: `GPL-3.0-or-later`
+  - Responsável pela base completa do executável nativo, tradutor Direct3D 12 / HLSL, camada HLE, menu F1/F10, gerenciamento de perfis/saves/logs e atualizações contínuas usadas como núcleo desta distribuição.
+- **Hustler** por **CoinTosser**
+  - Repositório: `https://git.gtahub.st/skodar/CoinTosser`
+  - Licença: `GPL-3.0-or-later`
+  - Base para o executável nativo de Windows em `native/` e partes do compilador/otimizador de shaders.
+- **larp** (CNF, commit `1c2a608`) & **LarpCity** (`https://github.com/larpcity/larp`, branch `main`, commit `0fb659f67`)
+  - Licença: `GPL-3.0-or-later`
+  - Projeto base original de compatibilidade, tradução de memória/heap, barreira D3D12 e subsistemas.
+- **larp-more-better**
+  - Licença: `GPL-3.0-or-later`
+  - Referência de integração nativa para o botão **Sair do jogo** (`EXIT_GAME`) no Menu de Pausa e base de **Raw Reflections (Beer RR)** para Ray Reconstruction (por **Beer**).
+- **tequila** (`https://github.com/recompdev/tequila`, `GPL-3.0`)
+  - Referências de endereçamento de amostragem, centralização exata de analógico (`tequila 0.3.0`) e separação de recursos R11G11B10 (`49973e7`).
+- **DropItLikeItsHot** (`https://github.com/RicerBoy/DropItLikeItsHot`, `GPL-3.0-or-later`)
+  - Passes extras de otimização e precisão (`fastfp`, `opt/more`, carregamentos vetoriais por `sozialamt`).
+- **clancy-larp** (`ka1qux`), **funk-larp** (`funkyraptorzz` / `GIMZZY`), **SAS CNF LARP LAUNCHER** (`SASKOMANDO` / `moistman7`), **VIctory** (`Marvisak` e variantes `VIctory-xmem`, `victory-8gb`, `VIctory-Hydra`, `ReVIctory`, `DexNom`, `VIctory-RTX`, `longroad`), **VI-Patch** (`ZiZc3`), **Whiskey** (`nerofrizzy`), **larp-amd** (`iceboerg00`), **VIda-LARP** (`Zelbrad`), **XCL** (`ivall/xcl`, `GPL-2.0-only` como referência comportamental).
+
+---
+
+## 2. Vídeo, Neural Rendering, Áudio & DualSense
+
+- **Vodka** por **skuza** (`git.gtahub.st/skuza/vodka` / `github.com/skuza-oss/vodka`, `GPL-3.0-or-later`, builds até `<= 0.9.2`)
+  - *Nota: utilizado apenas código auditado até a versão 0.9.2.*
+  - Contribuições integradas: Frame Warp e ajustes Reflex, bridge HDR10 para DLSS 5 Neural Rendering (`GCSC666`), densidade de população e distância de desenho, shaders substitutos de sombras/nuvens/água (`Vodka` contributors), thread dedicada de áudio Opus/mouse raw input, compactação de texturas, guardas de script e suporte completo ao **DualSense** via USB/Bluetooth (**twinsticks**, **Chris346logo/dualsense-ps5-parity 1.3**, **Sdore/SAxense** `MPL-2.0`, **vingt-2/dualsense-companion** `MIT`, **VIscosity** por `FrancescoGelosoEterea` e `marquezini`).
+- **vodka-fw** por **tomk134** (`https://github.com/tomk134/vodka-fw`, commits `0ede3b2` e `02792df`, `GPL-3.0-or-later`) & **reflex2-framewarp-reshade** por **chasmlol** (`https://github.com/chasmlol/reflex2-framewarp-reshade`, `MIT`)
+  - Predição de câmera, margem espelhada e parâmetros de Frame Warp.
+
+---
+
+## 3. Controles, Interface, Trainer, Conquistas & Online
+
+- **TrueKeys** por **FiveNine** (`https://github.com/FiveNine/truekeys`, v0.6.2, commit `4393c80`, `GPL-3.0-only`)
+  - Mapeamento nativo de teclado e mouse, câmera de mouse e prompts dinâmicos na tela.
+  - Recursos de terceiros incluídos via TrueKeys: ícones **Kenney** (`www.kenney.nl`, `CC0 1.0`) e glifos baseados em **DejaVu Sans Bold** (Bitstream Vera license).
+- **Meritline** por **SumoNoir (`iamdopamine`)** (`https://github.com/iamdopamine/Meritline`, commit `5659723`, `MIT`)
+  - Sistema de Conquistas, clonagem/injeção de entradas no Menu de Pausa, layout do hub, troféus, ícones de conquistas (`1.png`..`54.png`) e prompts de botões Xbox/PlayStation.
+- **worldsmith by worldsmithh** (**WorldSmithTrainerVI**, `https://git.gtahub.st/WorldSmith/WorldSmithTrainerVI`, `GPL-3.0-or-later`)
+  - *Aviso de atribuição (GPL-3.0 seção 7(b)):* **"worldsmith by worldsmithh"** e os contribuidores do `WorldSmithTrainerVI` são os autores originais das opções do trainer, métodos, assinaturas e mapeamentos de funções de script (com hashes da lista pública de natives do projeto VISE para o build 1.0.2.1). A arte/banner original do projeto WorldSmith é creditada a **Cavs** (esta interface usa o visual próprio do AndCity).
+- **Menyoo DX12** por **joeplenty** (`https://github.com/joeplenty/menyoo-dx12`, v4.1.3 / v4.3.2, `MIT`)
+  - Integração multiplayer zero-cheats (`menyoo-mp-proto` MYCP v3, `menyoo-relay` MYRL v1 e `coop-standalone` com compatibilidade entre jogadores AndCity e Menyoo DX12 nos relays públicos) e catálogo de armas do trainer.
+- **ImpulseTriggersVI** por **okone1995** (`https://github.com/okone1995/ImpulseTriggersVI`, v0.2.0, `GPL-3.0-or-later`), com contribuições/referências de **DriveLab** (`MIT`) e **gta6master** (`MIT`)
+  - Feedback nos gatilhos de impulso do controle Xbox conforme tração e deslizamento das rodas.
+
+---
+
+## 4. Mods & Ferramentas Integradas no Pacote
+
+- **Homestead (v0.5.0)** por **seven** (`https://git.gtahub.st/seven/homestead`)
+  - Mod para comprar propriedades, casas, apartamentos, garagens, oficina, docas e pets, integrado nativamente em `mods/Homestead/`.
+  - Créditos internos do Homestead:
+    - **mod-sdk** por **jack**
+    - **Home-Sweet-Home** (conceito e inspiração)
+    - **Kerosene** por **ACDevkit**
+    - **vicehook** por **0x000NULL**
+    - **vicerpf** (ferramentas RPF)
+    - **bcpack-rs** & **silicon-rans** (texturas BC7/compression)
+    - **Kaushan Script** font (`SIL Open Font License`)
+- **Vice Mapa** (`https://github.com/andsouzam/vice-mapa`)
+  - Dados e tiles do mapa interativo de Leonida com 11.084 locais, adaptado para o mapa nativo (`F1 > Mapa` e `Pausa > Mapa de Leonida`) com GPS e teleporte em tempo real. Dados sob **CC BY 4.0** e código sob **MIT**.
+
+---
+
+## 5. Runtimes & SDKs Externos Redistribuíveis
+
+Cada componente abaixo permanece sob a licença de seu respectivo fornecedor:
+- **Microsoft DirectX 12 Agility SDK** (`D3D12Core.dll`, `d3d12SDKLayers.dll`)
+- **SDL3** (`SDL3.dll`, build oficial `libsdl-org`, licença **zlib**)
+- **NVIDIA DLSS / Ray Reconstruction / Streamline** (`nvngx_dlss*.dll`, `sl.*.dll`)
+- **AMD FidelityFX Super Resolution (FSR 3.1 / FSR 4)** (`amd_fidelityfx_*.dll`)
+- **Intel XeSS** (`libxess*.dll`, `libxell*.dll`, `libxess_fg.dll`)
+
+> Para a lista histórica completa de contribuidores individuais de C/Rust/HLSL e debugging RDNA/Proton herdada da base Darner, consulte `NOTICE.md` no código-fonte.
