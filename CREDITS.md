@@ -1,6 +1,6 @@
-# Créditos, Projetos Base e Licenças — GTAVI (AndCity Nativo)
+# Créditos, Projetos Base e Licenças — GTAVI (AndCity)
 
-O **GTAVI (AndCity Nativo)** é construído em cima do **Darner** e suas atualizações como **base principal**, reunindo e adaptando recursos de diversos projetos abertos e mods criados pela comunidade. Todos os arquivos originais do jogo ficam fora deste pacote; abaixo estão os créditos completos de cada projeto envolvido.
+O **GTAVI (AndCity)** é construído em cima do **Darner** e suas atualizações como **base principal**, reunindo e adaptando recursos de diversos projetos abertos e mods criados pela comunidade. Todos os arquivos originais do jogo ficam fora deste pacote; abaixo estão os créditos completos de cada projeto envolvido.
 
 ---
 
