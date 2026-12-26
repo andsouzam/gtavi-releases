@@ -14,6 +14,7 @@ Repositório oficial de distribuição de binários e atualizações do **GTAVI 
 - **Fluxo Integrado no Menu de Pausa:** `Menu AndCity`, `Mapa de Leonida` e `Conquistas` abrem diretamente sobre o Menu de Pausa e retornam à pausa ao fechar (`Esc` / `B`), além da opção nativa **Sair do jogo** na aba *Jogo*.
 - **Mapa Interativo de Leonida:** Aba `Mapa` no menu `F1` e atalho no Menu de Pausa com **11.084 pontos de interesse**, **GPS ao vivo** e **teleporte**.
 - **Mod Homestead v0.5.0 Nativo:** Compre casas, apartamentos, garagens, docas, oficinas e decore interiores (`H` a pé ou `L3 + R3` no controle).
+- **Otimizado (`x86-64-v3`):** Compilado com instruções AVX2/FMA/BMI2 para menor latência na tradução D3D12/shaders (compatível com AMD Ryzen 1000+ e Intel Core 4ª geração+).
 - **Upscalers & Frame Generation:** Suporte a NVIDIA DLSS / Ray Reconstruction / Reflex / Frame Warp, AMD FSR 3.1 / FSR 4, Intel XeSS, V-Sync e Ultrawide.
 - **Modo Online & Tradução PT-BR:** Multiplayer cooperativo compatível com salas do Menyoo DX12 e interface completa em Português (`pt-BR`).
 
