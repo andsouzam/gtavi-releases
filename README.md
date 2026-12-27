@@ -15,9 +15,22 @@ Distribuição oficial **Click-and-Play** do **GTA VI** nativo no PC com foco em
 
 ---
 
+## Visual & Telas Nativas (`Menu Inicial` e `Opções`)
+
+| Primeiro Uso — Criação de Perfil | Tela Inicial — Perfis & Acesso Rápido |
+| :---: | :---: |
+| ![Criação de Perfil no Primeiro Uso](./docs/images/menu-inicial-primeiro-uso.png) | ![Tela Inicial com Perfis e Continuar](./docs/images/menu-inicial-principal.png) |
+
+| Menu de Opções — Aba `Tela` | Menu de Opções — Aba `Gráficos` (`Modo VRAM` & Presets) |
+| :---: | :---: |
+| ![Menu AndCity — Aba Tela](./docs/images/opcoes-tela.png) | ![Menu AndCity — Aba Gráficos](./docs/images/opcoes-graficos.png) |
+
+---
+
 ## Recursos Gráficos & Performance
 
 - **Presets Unificados (*Console / Qualidade*) + Resolução Livre:** Alterne em segundos entre **Xbox Series S**, **Xbox Series X**, **PlayStation 5**, **PlayStation 5 Pro**, perfis PC (*Ultra desempenho* a *Máx.*) ou *Personalizada* mantendo sua **resolução, proporção de tela e modo de janela totalmente livres** — incluindo suporte nativo a **Ultrawide** (21:9 / 32:9), posicionamento/escala de HUD e controle de barras em cutscenes e pausa.
+- **Modo VRAM (em *Gráficos*):** Opção **Ligado / Desligado** em **Menu AndCity > Gráficos** (e `F1`) que encerra processos nativos da área de trabalho do Windows (`explorer.exe`, Iniciar, Pesquisa e Widgets) enquanto você joga para liberar VRAM extra em placas de **8 GB**, restaurando o `explorer.exe` automaticamente ao desligar a opção, sair do jogo ou encerrar inesperadamente.
 - **Upscaling Completo + DLSS 5 Neural Rendering:** Suporte nativo a **NVIDIA DLSS**, **AMD FSR 3.1 / FSR 4** e **Intel XeSS**, além do **DLSS 5 Neural Rendering (DLSSNR5)** habilitado também para placas RTX compatíveis fora da série RTX 50 — agora com ajuste de **estilo**, número de **passagens (1 a 10)** e escala granular de renderização (**15%, 25%, 35%, 50%, 75% e 100%**) diretamente no Menu AndCity. As opções de **HDR** aparecem automaticamente apenas quando o HDR está disponível na sua tela.
 - **Geração de Quadros Múltipla (2x / 3x / 4x):** Escolha entre **DLSS Frame Generation**, **AMD FSR FG** ou **Intel XeSS Frame Generation**, com **MFG-Unlocker v1.8.2** integrado para liberar geração múltipla de quadros também em GPUs RTX 20/30/40.
 - **Ray Tracing, Beer RR & Baixa Latência:** Suporte completo a **Ray Tracing**, **Ray Reconstruction** (com **Reflexos brutos / Beer RR**), **NVIDIA Reflex + NVIDIA Frame Warp** e **V-Sync** configurável.
@@ -80,6 +93,6 @@ Distribuição oficial **Click-and-Play** do **GTA VI** nativo no PC com foco em
 ## Créditos & Código-Fonte
 
 - **Código-Fonte Público (GPL-3.0-or-later):** [`andsouzam/andcity-source`](https://github.com/andsouzam/andcity-source) *(engine `Darner` adaptada + código completo do launcher `GTAVI.exe`, instalador e atualizador)*.
-- **Projeto Base Principal:** **[Darner](https://git.gtahub.st/TrustNo1/Darner)** (`TrustNo1`, GPL-3.0-or-later) somado a contribuições essenciais da comunidade: **Hustler**, **tequila**, **LarpCity**, **larp**, **larp-more-better**, **TrueKeys**, **Meritline**, **WorldSmithTrainerVI**, **Menyoo DX12**, **Vodka** (`<= 0.9.2`), **vodka-fw**, **reflex2-framewarp-reshade**, **dualsense-ps5-parity**, **SAxense**, **ImpulseTriggersVI**, **Homestead (`v0.5.2`)**, **MFG-Unlocker (`v1.8.2`)**, **Vice Mapa** e runtimes gráficos (D3D12 Agility SDK, SDL3, NVIDIA DLSS/Streamline, AMD FSR e Intel XeSS).
+- **Projeto Base Principal:** **[Darner](https://git.gtahub.st/TrustNo1/Darner)** (`TrustNo1`, GPL-3.0-or-later) somado a contribuições essenciais da comunidade: **Hustler**, **tequila**, **LarpCity**, **larp**, **larp-more-better**, **TrueKeys**, **Meritline**, **WorldSmithTrainerVI**, **Menyoo DX12**, **Vodka** (`<= 0.9.2`), **vodka-fw**, **reflex2-framewarp-reshade**, **dualsense-ps5-parity**, **SAxense**, **ImpulseTriggersVI**, **Homestead (`v0.5.2`)**, **MFG-Unlocker (`v1.8.2`)**, **Vice Mapa**, **Modo VRAM (`OSPDavid/modo-vram`, MIT)** e runtimes gráficos (D3D12 Agility SDK, SDL3, NVIDIA DLSS/Streamline, AMD FSR e Intel XeSS).
 
 Consulte **[CREDITS.md](./CREDITS.md)** para todas as atribuições, links, hashes e licenças completas.
