@@ -1,6 +1,10 @@
 # Créditos, Projetos Base e Licenças — GTAVI (AndCity)
 
-O **GTAVI (AndCity)** é construído em cima do **Darner** e suas atualizações como **base principal**, reunindo e adaptando recursos de diversos projetos abertos e mods criados pela comunidade. Todos os arquivos originais do jogo ficam fora deste pacote; abaixo estão os créditos completos de cada projeto envolvido.
+O **GTAVI (AndCity)** é construído em cima do **Darner** e suas atualizações como **base principal**, reunindo e adaptando recursos de diversos projetos abertos e mods criados pela comunidade.
+- **Repositório de Código-Fonte (GPL-3.0-or-later):** [`https://github.com/andsouzam/andcity-source`](https://github.com/andsouzam/andcity-source) *(código completo usado nesta distribuição, incluindo engine adaptada e launcher/instalador Click-and-Play)*.
+- **Repositório de Releases Binárias:** [`https://github.com/andsouzam/gtavi-releases`](https://github.com/andsouzam/gtavi-releases)
+
+Todos os arquivos originais do jogo ficam fora destes repositórios; abaixo estão os créditos completos de cada projeto envolvido.
 
 ---
 
@@ -20,8 +24,8 @@ O **GTAVI (AndCity)** é construído em cima do **Darner** e suas atualizações
 - **larp-more-better**
   - Licença: `GPL-3.0-or-later`
   - Referência de integração nativa para o botão **Sair do jogo** (`EXIT_GAME`) no Menu de Pausa e base de **Raw Reflections (Beer RR)** para Ray Reconstruction (por **Beer**).
-- **tequila** (`https://github.com/recompdev/tequila`, `GPL-3.0`)
-  - Referências de endereçamento de amostragem, centralização exata de analógico (`tequila 0.3.0`) e separação de recursos R11G11B10 (`49973e7`).
+- **tequila** (`https://github.com/recompdev/tequila`, v0.7.2, `GPL-3.0`)
+  - Referências de endereçamento de amostragem, centralização exata de analógico (`tequila 0.3.0`), separação de recursos R11G11B10 (`49973e7`) e melhorias de compatibilidade Streamline/sRGB/UAV/pacing (`v0.7.2`).
 - **DropItLikeItsHot** (`https://github.com/RicerBoy/DropItLikeItsHot`, `GPL-3.0-or-later`)
   - Passes extras de otimização e precisão (`fastfp`, `opt/more`, carregamentos vetoriais por `sozialamt`).
 - **clancy-larp** (`ka1qux`), **funk-larp** (`funkyraptorzz` / `GIMZZY`), **SAS CNF LARP LAUNCHER** (`SASKOMANDO` / `moistman7`), **VIctory** (`Marvisak` e variantes `VIctory-xmem`, `victory-8gb`, `VIctory-Hydra`, `ReVIctory`, `DexNom`, `VIctory-RTX`, `longroad`), **VI-Patch** (`ZiZc3`), **Whiskey** (`nerofrizzy`), **larp-amd** (`iceboerg00`), **VIda-LARP** (`Zelbrad`), **XCL** (`ivall/xcl`, `GPL-2.0-only` como referência comportamental).
@@ -40,7 +44,7 @@ O **GTAVI (AndCity)** é construído em cima do **Darner** e suas atualizações
 
 ## 3. Controles, Interface, Trainer, Conquistas & Online
 
-- **TrueKeys** por **FiveNine** (`https://github.com/FiveNine/truekeys`, v0.6.2, commit `4393c80`, `GPL-3.0-only`)
+- **TrueKeys** por **FiveNine** (`https://github.com/FiveNine/truekeys`, v0.6.3, `GPL-3.0-only`)
   - Mapeamento nativo de teclado e mouse, câmera de mouse e prompts dinâmicos na tela.
   - Recursos de terceiros incluídos via TrueKeys: ícones **Kenney** (`www.kenney.nl`, `CC0 1.0`) e glifos baseados em **DejaVu Sans Bold** (Bitstream Vera license).
 - **Meritline** por **SumoNoir (`iamdopamine`)** (`https://github.com/iamdopamine/Meritline`, commit `5659723`, `MIT`)
@@ -56,7 +60,7 @@ O **GTAVI (AndCity)** é construído em cima do **Darner** e suas atualizações
 
 ## 4. Mods & Ferramentas Integradas no Pacote
 
-- **Homestead (v0.5.1)** por **seven** (`https://git.gtahub.st/seven/homestead`)
+- **Homestead (v0.5.2)** por **seven** (`https://git.gtahub.st/seven/homestead`)
   - Mod para comprar propriedades, casas, apartamentos, garagens, oficina, docas e pets, integrado nativamente em `mods/Homestead/`.
   - Créditos internos do Homestead:
     - **mod-sdk** por **jack**
@@ -76,7 +80,7 @@ O **GTAVI (AndCity)** é construído em cima do **Darner** e suas atualizações
 Cada componente abaixo permanece sob a licença de seu respectivo fornecedor:
 - **Microsoft DirectX 12 Agility SDK** (`D3D12Core.dll`, `d3d12SDKLayers.dll`)
 - **SDL3** (`SDL3.dll`, build oficial `libsdl-org`, licença **zlib**)
-- **NVIDIA DLSS / Ray Reconstruction / Streamline** (`nvngx_dlss*.dll`, `sl.*.dll`)
+- **NVIDIA DLSS / Ray Reconstruction / Streamline** (`nvngx_dlss*.dll`, `sl.*.dll`) & **MFG-Unlocker (`v1.8.2`)**
 - **AMD FidelityFX Super Resolution (FSR 3.1 / FSR 4)** (`amd_fidelityfx_*.dll`)
 - **Intel XeSS** (`libxess*.dll`, `libxell*.dll`, `libxess_fg.dll`)
 
