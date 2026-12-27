@@ -56,7 +56,7 @@ O **GTAVI (AndCity)** é construído em cima do **Darner** e suas atualizações
 
 ## 4. Mods & Ferramentas Integradas no Pacote
 
-- **Homestead (v0.5.0)** por **seven** (`https://git.gtahub.st/seven/homestead`)
+- **Homestead (v0.5.1)** por **seven** (`https://git.gtahub.st/seven/homestead`)
   - Mod para comprar propriedades, casas, apartamentos, garagens, oficina, docas e pets, integrado nativamente em `mods/Homestead/`.
   - Créditos internos do Homestead:
     - **mod-sdk** por **jack**
