@@ -72,6 +72,8 @@ Todos os arquivos originais do jogo ficam fora destes repositórios; abaixo est�
     - **Kaushan Script** font (`SIL Open Font License`)
 - **Vice Mapa** (`https://github.com/andsouzam/vice-mapa`)
   - Dados e tiles do mapa interativo de Leonida com 11.084 locais, adaptado para o mapa nativo (`F1 > Mapa` e `Pausa > Mapa de Leonida`) com GPS e teleporte em tempo real. Dados sob **CC BY 4.0** e código sob **MIT**.
+- **Modo VRAM** por **OSPDavid** (`https://github.com/OSPDavid/modo-vram`, `MIT`)
+  - Referência de suspensão e restauração da área de trabalho/shell nativo do Windows (`explorer.exe`, Iniciar, Pesquisa e Widgets) integrada como opção **Modo VRAM** na aba **Gráficos**, com restauração automática garantida pelo jogo e pelo supervisor ao desligar ou encerrar a execução.
 
 ---
 
