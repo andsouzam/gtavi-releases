@@ -1,42 +1,85 @@
-# GTAVI — AndCity (Releases)
+# GTAVI — AndCity
 
-Repositório oficial de distribuição de binários e atualizações do **GTAVI (AndCity)** em modo *Click-and-Play*.
+Distribuição oficial **Click-and-Play** do **GTA VI** nativo no PC com foco em desempenho, qualidade visual, controles nativos e sistemas integrados ao jogo.
 
 > [!IMPORTANT]
-> Este pacote contém apenas o executável launcher (`GTAVI.exe`), os binários nativos, mods integrados e runtimes gráficos necessários. **Nenhum arquivo original do jogo (~209 GB) está incluído.** Basta colocar a pasta `game` dentro de `AndCity` (`C:\Games\AndCity\game`) ou apontar onde está `game_scarlett_master.exe` na primeira inicialização.
+> Este pacote inclui apenas o launcher (`GTAVI.exe`), os binários nativos, mods integrados e runtimes gráficos. **Os arquivos originais do jogo (~209 GB) não estão incluídos** — basta colocar a pasta `game` dentro da pasta `AndCity` (ou selecionar o local onde está `game_scarlett_master.exe` na primeira inicialização).
 
 ---
 
-## Principais Recursos
+## Por que usar o GTAVI (AndCity)?
 
-- **`GTAVI.exe` Unificado + Auto-Update (Limpo e Sem Terminal):** Ponto único de entrada (sem `.cmd` e sem janela preta de terminal/CMD ao iniciar). Detecta automaticamente `AndCity\game` (ou `AndCity\game\scarlet`), prepara configurações, VC++ Runtime, primeira inicialização nativa e verifica atualizações no GitHub (`SHA-256` verificado), preservando `home\` e saves intactos. Não grava arquivos de log no dia a dia (ative apenas sob demanda com `GTAVI.exe --logs` ou `ANDCITY_LOGS=1`) e usa janelas nativas no estilo AndCity para perguntas ou alertas.
-- **Chuva e Clima Dinâmico Ativados por Padrão:** Correções de chuva caindo no modo livre (`rain.rs` / `weather = rain`), alcance de neblina (`rain_range`) e progressão sazonal dinâmica (`weather.rs`) ligadas nativamente para todos.
-- **Fluxo Integrado no Menu de Pausa + Menu AndCity Fullscreen:** Pelo Menu de Pausa, **`Menu AndCity`**, **`Mapa de Leonida`**, **`Conquistas`** e **`Homestead`** abrem diretamente no fluxo do jogo e retornam à pausa ao fechar (`Esc` / `B`), além da opção nativa **Sair** na aba *Jogo* e **Importar Save** posicionada logo acima de *Sair* dentro de **Pausa > Jogo**. Pressionar `F1` ou `F10` em jogo mantém o acesso rápido ao menu de sobreposição tradicional.
-- **Mapa Interativo de Leonida (Tela Cheia + Sobreposição):** Pelo **Menu de Pausa > Mapa de Leonida**, abre o Atlas completo em **Tela Cheia** com renderização de alta resolução (cores oficiais Dia/Noite), regiões (`Vice City`, `Port Gellhorn`, `Lake Leonida`, etc.), busca (`/`), categorias (`LB`/`RB`), zoom (`LT`/`RT`), movimentação suave pelos dois analógicos, navegação D-Pad no HUD, **11.084 locais**, GPS ao vivo e teleporte direto; pela aba **`F1 > Mapa`**, mantém a sobreposição transparente sobre o jogo (com opção *Tela cheia* para expandir).
-- **Importador de Saves & Conquistas (VODKA e larp-more-better) + Zero Saves Pessoais no Pacote:** Instalador e jogo já vêm 100% limpos (auditoria automática garante zero saves ou dados de Homestead pessoais empacotados). O instalador e o jogo oferecem importação guiada (com backup automático) trazendo saves e conquistas de instalações locais anteriores de **VODKA** (`<= 0.9.2`) e **larp-more-better** diretamente pelo **Menu de Pausa > Jogo > Importar Save** (acima de *Sair*) ou em `F1 > Dados de save > Importar save`, além de sincronização automática multi-loja (**Victory/Meritline**, **LMB**, **VODKA**, **ViceTrack**, **SumoNoir**) e reconhecimento de conquistas a partir de saves pré-existentes carregados.
-- **DLSS 5 Neural Rendering (DLSSNR5) fora da Série RTX 50 & Pacote DLSS Completo:** Inclui módulo de compatibilidade (`dlss5-compat/nvngx_dlssnr.dll`) liberando o DLSS Neural Rendering também em GPUs RTX 20/30/40 compatíveis, além de trazer `nvngx_dlssg.dll` já integrado e sincronizado na pasta `dlss/` para nunca mais solicitar download do SDK da NVIDIA no GitHub ao iniciar (suporta também FSR 3.1/4, XeSS, V-Sync e Ultrawide).
-- **Mod Homestead v0.5.1 Nativo + Atalho no Menu de Pausa & F1:** Compre casas, apartamentos, garagens, docas, oficinas e decore interiores abrindo diretamente pelo **Menu de Pausa > Homestead** ou pelo botão **Abrir Homestead** nas abas `Rápido` / `Ferramentas` (`F1` / `View + Menu`), além de `H` a pé ou `L3 + R3`.
-- **Otimizado (`x86-64-v3`):** Compilado com instruções AVX2/FMA/BMI2 para menor latência na tradução D3D12/shaders (compatível com AMD Ryzen 1000+ e Intel Core 4ª geração+).
-- **Modo Online & Tradução PT-BR:** Multiplayer cooperativo compatível com salas do Menyoo DX12 e interface completa em Português (`pt-BR`).
+- **Abrir e Jogar (`GTAVI.exe` Único):** Sem scripts `.cmd` nem janela de console. Detecta automaticamente `AndCity\game` (ou `game\scarlet`), prepara o Visual C++ Runtime e shaders com barra de progresso por etapa e mantém o jogo atualizado automaticamente via GitHub Releases sem apagar seus saves ou preferências.
+- **Mais Desempenho e Qualidade Visual no PC:** Compilado com otimizações `x86-64-v3` (AVX2/FMA/BMI2), correções nativas para **chuva e clima dinâmico** no mundo livre, **complementos extras do jogo (Edição Ultimate e Pacote Vintage) habilitados por padrão** e todos os runtimes gráficos já embutidos — sem avisos pedindo downloads extras ao iniciar.
+- **Sistemas Integrados ao Visual do Jogo:** Tela inicial própria com perfis protegidos, **Menu AndCity** em tela cheia no estilo nativo, **Atlas Interativo de Leonida**, sistema de **Conquistas**, mod **Homestead**, **Online Cooperativo** e **Trainer** completo em Português (`pt-BR`).
 
 ---
 
-## Base do Projeto & Créditos
+## Recursos Gráficos & Performance
 
-O **GTAVI (AndCity Nativo)** utiliza o projeto **Darner** (`git.gtahub.st/TrustNo1/Darner`, GPL-3.0-or-later) e suas atualizações como **base principal**, integrado e expandido com contribuições de toda a comunidade:
-
-- **Base principal:** [Darner](https://git.gtahub.st/TrustNo1/Darner) (`TrustNo1`), **Hustler** (`CoinTosser`), **LarpCity** (`larpcity/larp`), **larp** (`CNF`), **recompdev/tequila**, **DropItLikeItsHot** (`RicerBoy/DropItLikeItsHot`), **clancy-larp** (`ka1qux`), **VIctory** e derivados, **VI-Patch**, **larp-more-better**, **XCL**.
-- **Frame Generation, RDNA & Input Avançado:** **Vodka** (`skuza`, até <= 0.9.2), **vodka-fw** (`tomk134`), **reflex2-framewarp-reshade** (`chasmlol`), **dualsense-ps5-parity** (`Chris346logo`), **SAxense** (`Sdore`), **ImpulseTriggersVI** (`okone1995`), **DriveLab**, **gta6master**.
-- **Controles PC, Conquistas, Trainer & Online:** **TrueKeys** (`FiveNine` + ícones Kenney CC0 e fonte DejaVu Sans Bold), **Meritline** (`SumoNoir` / `iamdopamine`), **worldsmith by worldsmithh** (`WorldSmithTrainerVI` — arte original por Cavs; hashes VISE), **Menyoo DX12** (`joeplenty`).
-- **Mods & Mapa Integrados:** **Homestead** (`seven`, com `mod-sdk` por `jack`, `Home-Sweet-Home`, `Kerosene` por `ACDevkit`, `vicehook` por `0x000NULL`, `vicerpf`, `bcpack-rs`, `silicon-rans` e fonte Kaushan Script) e **Vice Mapa** (`andsouzam/vice-mapa`, CC BY 4.0 / MIT).
-- **Runtimes Externos:** Microsoft DirectX 12 Agility SDK, SDL3 (`libsdl-org`), NVIDIA DLSS / Streamline, AMD FidelityFX FSR, Intel XeSS.
-
-Consulte o arquivo completo **[CREDITS.md](./CREDITS.md)** para links, hashes/commits exatos, atribuições detalhadas e avisos de licença (GPL-3.0 / MIT / CC BY 4.0 / zlib).
+- **Presets Unificados (*Console / Qualidade*) + Resolução Livre:** Alterne em segundos entre **Xbox Series S**, **Xbox Series X**, **PlayStation 5**, **PlayStation 5 Pro**, perfis PC (*Ultra desempenho* a *Máx.*) ou *Personalizada* mantendo sua **resolução, proporção de tela e modo de janela totalmente livres** — incluindo suporte nativo a **Ultrawide** (21:9 / 32:9), posicionamento/escala de HUD e controle de barras em cutscenes e pausa.
+- **Upscaling Completo + DLSS 5 Neural Rendering:** Suporte nativo a **NVIDIA DLSS**, **AMD FSR 3.1 / FSR 4** e **Intel XeSS**, além do **DLSS 5 Neural Rendering (DLSSNR5)** habilitado também para placas RTX compatíveis fora da série RTX 50 — agora com ajuste de **estilo**, número de **passagens (1 a 10)** e escala granular de renderização (**15%, 25%, 35%, 50%, 75% e 100%**) diretamente no Menu AndCity. As opções de **HDR** aparecem automaticamente apenas quando o HDR está disponível na sua tela.
+- **Geração de Quadros Múltipla (2x / 3x / 4x):** Escolha entre **DLSS Frame Generation**, **AMD FSR FG** ou **Intel XeSS Frame Generation**, com **MFG-Unlocker v1.8.2** integrado para liberar geração múltipla de quadros também em GPUs RTX 20/30/40.
+- **Ray Tracing, Beer RR & Baixa Latência:** Suporte completo a **Ray Tracing**, **Ray Reconstruction** (com **Reflexos brutos / Beer RR**), **NVIDIA Reflex + NVIDIA Frame Warp** e **V-Sync** configurável.
+- **Menu AndCity (Tela Cheia), Confirmação de Reinício & Overlay (`F1` / `F10`):** Enquanto o **Menu AndCity** em tela cheia organiza o essencial (*Tela*, *Imagem*, *Controles*, *Trainer*, *Online*, *Saves*, *Jogo* + subpágina de gráficos avançados) e confirma opções que exigem reinício com **reinício imediato recarregando o último save automaticamente**, o menu em sobreposição mantém todas as opções granulares de iluminação, sombras, texturas, filtros e painel de estatísticas (`F3`) acessíveis a qualquer instante.
 
 ---
 
-## Como Instalar / Atualizar
+## Mecânicas & Recursos Integrados
 
-1. Baixe **`GTAVI-ClickAndPlay-Setup.exe`** da [última Release](https://github.com/andsouzam/gtavi-releases/releases/latest) e execute.
-2. Abra o atalho **GTA VI** na Área de Trabalho (ou `GTAVI.exe`).
-3. Nas próximas atualizações, o próprio `GTAVI.exe` avisa e aplica o pacote `GTAVI-Update.zip` automaticamente verificando o `SHA256SUMS.txt`.
+- **Tela Inicial Nativa & Perfis com Avatar e Senha:**
+  - Criação guiada do perfil no primeiro acesso (nome + **avatar dos personagens de GTA VI** ou foto própria).
+  - Exibição automática de **Continuar** quando já existe save no perfil selecionado.
+  - Criação rápida de novos perfis (`N` no teclado / `X` no Xbox / `□` no PlayStation), troca entre perfis com as setas e editor completo (`E` / `Y` / `△`) para renomear, trocar avatar, definir **senha individual**, ativar **proteção contra exclusão** ou remover perfis.
+- **Menu de Pausa Expandido & Saída Segura:**
+  - Acesso direto no Menu de Pausa ao **`Menu AndCity`** (Tela Cheia), **`Mapa de Leonida`** (Tela Cheia), **`Conquistas`** e **`Homestead`**, retornando à pausa ao fechar (`Esc` / `B`), além da opção nativa **`Sair`** adicionada na aba *Jogo* e confirmação de saída antes de fechar.
+- **Atlas Interativo de Leonida (Tela Cheia & `F1 > Mapa`):**
+  - Mapa completo em alta resolução (Dia e Noite) com mais de **11.000 pontos de interesse**, busca instantânea, filtros por categoria, **GPS em tempo real** e **teleporte direto** para qualquer local (duplo clique no mapa ou navegação completa no controle: analógicos movem/cursor, `LT`/`RT` zoom, `LB`/`RB` categorias e setas no HUD).
+- **Homestead v0.5.2 Nativo:**
+  - Compre casas, apartamentos, garagens, docas e oficinas, personalize interiores e gerencie propriedades abrindo pelo **Menu de Pausa > Homestead**, botão rápido em `F1` (`View + Menu`), tecla `H` a pé ou `L3 + R3` no controle.
+- **Importação de Saves & Conquistas:**
+  - Tela nativa de **Conquistas** capaz de reconhecer conquistas a partir de saves pré-existentes.
+  - Importe saves e progresso de instalações anteriores de **VODKA** (`<= 0.9.2`), **larp-more-better** ou pacotes locais `.zip` durante o **Instalador**, em **`Menu AndCity > Saves > Importar save…`** (pela Tela Inicial aplica na hora sem reiniciar o executável) ou pelo overlay em **`F1 / F10 > Saves > Importar save…`**, além de exportação em `.zip` para backup.
+- **Modo Online Cooperativo & Trainer em Português:**
+  - Salas cooperativas compatíveis com **Menyoo DX12** nos relays públicos e **Trainer** traduzido para **PT-BR** com suporte a atalhos customizados em teclado e controle.
+- **Controles PC Nativos, 1ª Pessoa & Haptics:**
+  - Mouse e teclado nativos (**TrueKeys**), câmera livre/1ª pessoa com FOV independente a pé e em veículos, ícones dinâmicos Xbox/PlayStation, **gatilhos adaptativos e feedback háptico do DualSense** e **Impulse Triggers** no Xbox.
+
+---
+
+## Controles & Atalhos Rápidos
+
+| Ação | Teclado / Mouse | Controle (Xbox / PlayStation) |
+| :--- | :--- | :--- |
+| Abrir Overlay Avançado AndCity | `F1` ou `F10` | `View + Menu` / Menu de Pausa |
+| Menu AndCity em Tela Cheia | `Menu de Pausa > Menu AndCity` ou `Tela Inicial > Opções` | Mesmo caminho |
+| Mapa de Leonida em Tela Cheia | `Menu de Pausa > Mapa de Leonida` | Mesmo caminho (`Analógicos` / `LT`/`RT` / `LB`/`RB`) |
+| Homestead (Imóveis & Decoração) | `H` (a pé) ou `Menu de Pausa > Homestead` | `L3 + R3` ou `Menu de Pausa > Homestead` |
+| Estatísticas de Desempenho | `F3` | Configurável em `Controles` |
+| Novo / Editar Perfil (Tela Inicial) | `N` (Novo) / `E` (Editar) | `X`/`□` (Novo) / `Y`/`△` (Editar) |
+| Importar Save | Instalador ou `Menu AndCity > Saves > Importar save…` | Mesmo caminho (`F1 > Saves > Importar save…`) |
+
+---
+
+## Como Instalar e Atualizar
+
+1. Baixe **`GTAVI-ClickAndPlay-Setup.exe`** na página de **[Releases](https://github.com/andsouzam/gtavi-releases/releases/latest)** e execute o instalador.
+2. Aponte sua pasta `game` (onde está `game_scarlett_master.exe`) ou deixe-a dentro da pasta de instalação (`AndCity\game`).
+3. Abra pelo atalho **GTA VI** na Área de Trabalho (ou diretamente em `GTAVI.exe`).
+4. Sempre que houver uma nova versão publicada aqui, o próprio launcher oferece a atualização automática preservando todos os seus perfis e saves.
+
+### Requisitos Mínimos
+
+- **SO:** Windows 10 / 11 (64 bits)
+- **CPU:** Processador com suporte a **x86-64-v3 / AVX2** (Intel Core 4ª geração+ ou AMD Ryzen 1000+)
+- **GPU:** Placa de vídeo compatível com **DirectX 12** (NVIDIA RTX recomendada para DLSS, DLSSNR5, Frame Warp e Frame Generation; também suporta FSR e XeSS)
+- **Arquivos Base:** Pasta original do jogo contendo `game_scarlett_master.exe`
+
+---
+
+## Créditos & Código-Fonte
+
+- **Código-Fonte Público (GPL-3.0-or-later):** [`andsouzam/andcity-source`](https://github.com/andsouzam/andcity-source) *(engine `Darner` adaptada + código completo do launcher `GTAVI.exe`, instalador e atualizador)*.
+- **Projeto Base Principal:** **[Darner](https://git.gtahub.st/TrustNo1/Darner)** (`TrustNo1`, GPL-3.0-or-later) somado a contribuições essenciais da comunidade: **Hustler**, **tequila**, **LarpCity**, **larp**, **larp-more-better**, **TrueKeys**, **Meritline**, **WorldSmithTrainerVI**, **Menyoo DX12**, **Vodka** (`<= 0.9.2`), **vodka-fw**, **reflex2-framewarp-reshade**, **dualsense-ps5-parity**, **SAxense**, **ImpulseTriggersVI**, **Homestead (`v0.5.2`)**, **MFG-Unlocker (`v1.8.2`)**, **Vice Mapa** e runtimes gráficos (D3D12 Agility SDK, SDL3, NVIDIA DLSS/Streamline, AMD FSR e Intel XeSS).
+
+Consulte **[CREDITS.md](./CREDITS.md)** para todas as atribuições, links, hashes e licenças completas.
