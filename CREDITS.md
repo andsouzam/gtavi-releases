@@ -25,10 +25,12 @@ Todos os arquivos originais do jogo ficam fora destes repositórios; abaixo est�
   - Licença: `GPL-3.0-or-later`
   - Referência de integração nativa para o botão **Sair do jogo** (`EXIT_GAME`) no Menu de Pausa e base de **Raw Reflections (Beer RR)** para Ray Reconstruction (por **Beer**).
 - **tequila** (`https://github.com/recompdev/tequila`, v0.7.2, `GPL-3.0`)
-  - Referências de endereçamento de amostragem, centralização exata de analógico (`tequila 0.3.0`), separação de recursos R11G11B10 (`49973e7`) e melhorias de compatibilidade Streamline/sRGB/UAV/pacing (`v0.7.2`).
+  - Referências de endereçamento de amostragem, centralização exata de analógico (`tequila 0.3.0`), separação de recursos R11G11B10 (`49973e7`) e detecção/importação de saves e conquistas (`v0.7.2`).
+- **clancy-larp** por **ka1qux** (`https://github.com/ka1qux/clancy-larp`, v2.2.0, `GPL-3.0-or-later`), com patches de **mandy (`MandyFR`)** e **coroq**
+  - Correções do executável 1.0.2.1 integradas ao `darner-pc` / `darner-loader`: limpeza do pool de quadros (`frame_pools.rs`), proteção contra limites/sentinelas de esqueleto e listas (`dead_ends.rs`: `DARNER_BROKEN_HALVES`, `DARNER_LIST_SEARCH`, `DARNER_END_STOP`), filtro temporal inicial de sombras RT e câmera submersa (`picture_fixes.rs`: `DARNER_FIRST_MOVE`, `DARNER_WATER_GLASS`), estabilização em dupla precisão do near-detail (`near_detail.rs`: `DARNER_STEADY_NEAR_DETAIL`), detecção de cortes de câmera e pausas para resets de Frame Generation (`DARNER_FG_HISTORY_BREAKS`) e importação de saves/conquistas.
 - **DropItLikeItsHot** (`https://github.com/RicerBoy/DropItLikeItsHot`, `GPL-3.0-or-later`)
   - Passes extras de otimização e precisão (`fastfp`, `opt/more`, carregamentos vetoriais por `sozialamt`).
-- **clancy-larp** (`ka1qux`), **funk-larp** (`funkyraptorzz` / `GIMZZY`), **SAS CNF LARP LAUNCHER** (`SASKOMANDO` / `moistman7`), **VIctory** (`Marvisak` e variantes `VIctory-xmem`, `victory-8gb`, `VIctory-Hydra`, `ReVIctory`, `DexNom`, `VIctory-RTX`, `longroad`), **VI-Patch** (`ZiZc3`), **Whiskey** (`nerofrizzy`), **larp-amd** (`iceboerg00`), **VIda-LARP** (`Zelbrad`), **XCL** (`ivall/xcl`, `GPL-2.0-only` como referência comportamental).
+- **funk-larp** (`funkyraptorzz` / `GIMZZY`), **SAS CNF LARP LAUNCHER** (`SASKOMANDO` / `moistman7`), **VIctory** (`Marvisak` e variantes `VIctory-xmem`, `victory-8gb`, `VIctory-Hydra`, `ReVIctory`, `DexNom`, `VIctory-RTX`, `longroad`), **VIctory Bogdy**, **VI-Patch** (`ZiZc3`), **Whiskey** (`nerofrizzy`), **larp-amd** (`iceboerg00`), **VIda-LARP** (`Zelbrad`), **XCL** (`ivall/xcl`, `GPL-2.0-only` como referência comportamental).
 
 ---
 
