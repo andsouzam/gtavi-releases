@@ -34,14 +34,14 @@ Distribuição oficial **Click-and-Play** do **GTA VI** nativo no PC com foco em
 - **Upscaling Completo + DLSS 5 Neural Rendering:** Suporte nativo a **NVIDIA DLSS**, **AMD FSR 3.1 / FSR 4** e **Intel XeSS**, além do **DLSS 5 Neural Rendering (DLSSNR5)** habilitado também para placas RTX compatíveis fora da série RTX 50 — agora com ajuste de **estilo**, número de **passagens (1 a 10)** e escala granular de renderização (**15%, 25%, 35%, 50%, 75% e 100%**) diretamente no Menu AndCity. As opções de **HDR** aparecem automaticamente apenas quando o HDR está disponível na sua tela.
 - **Geração de Quadros Múltipla (2x / 3x / 4x):** Escolha entre **DLSS Frame Generation**, **AMD FSR FG** ou **Intel XeSS Frame Generation**, com **MFG-Unlocker v1.8.2** integrado para liberar geração múltipla de quadros também em GPUs RTX 20/30/40.
 - **Ray Tracing, Beer RR & Baixa Latência:** Suporte completo a **Ray Tracing**, **Ray Reconstruction** (com **Reflexos brutos / Beer RR**), **NVIDIA Reflex + NVIDIA Frame Warp** e **V-Sync** configurável.
-- **Menu AndCity (Tela Cheia), Confirmação de Reinício & Overlay (`F1` / `F10`):** Enquanto o **Menu AndCity** em tela cheia organiza o essencial (*Tela*, *Imagem*, *Controles*, *Trainer*, *Online*, *Saves*, *Jogo* + subpágina de gráficos avançados) e confirma opções que exigem reinício com **reinício imediato recarregando o último save automaticamente**, o menu em sobreposição mantém todas as opções granulares de iluminação, sombras, texturas, filtros e painel de estatísticas (`F3`) acessíveis a qualquer instante.
+- **Menu AndCity (Tela Cheia), Confirmação de Reinício & Overlay (`F1` / `F10`):** Enquanto o **Menu AndCity** em tela cheia organiza cada categoria em grupos claros (*Tela* em Saída/Latência/HDR/Imagem; *Gráficos* com seção dedicada **DLSS 5**; subpágina **Gráficos >> Avançados** com distâncias de objetos/LOD, tesselação/geometria/renderização e qualidade/simulação/ondas/reflexos da água; *Controles*, *Online*, *Saves*, *Jogo* com chave **Mostrar aba Trainer** mantendo o Trainer oculto por padrão) e confirma opções que exigem reinício recarregando o último save automaticamente, o menu em sobreposição mantém todos os controles granulares e estatísticas (`F3`) acessíveis a qualquer instante.
 
 ---
 
 ## Mecânicas & Recursos Integrados
 
-- **Tela Inicial Nativa & Perfis com Avatar e Senha:**
-  - Criação guiada do perfil no primeiro acesso (nome + **avatar dos personagens de GTA VI** ou foto própria).
+- **Tela Inicial Nativa & Perfis com Avatar, Senha e Importação Direta:**
+  - Criação guiada do perfil no primeiro acesso (nome + **avatar dos personagens de GTA VI** ou foto própria) **com importação de save integrada diretamente na criação** (detecção automática ou seleção de pasta no PC).
   - Exibição automática de **Continuar** quando já existe save no perfil selecionado.
   - Criação rápida de novos perfis (`N` no teclado / `X` no Xbox / `□` no PlayStation), troca entre perfis com as setas e editor completo (`E` / `Y` / `△`) para renomear, trocar avatar, definir **senha individual**, ativar **proteção contra exclusão** ou remover perfis.
 - **Menu de Pausa Expandido & Saída Segura:**
@@ -52,9 +52,9 @@ Distribuição oficial **Click-and-Play** do **GTA VI** nativo no PC com foco em
   - Compre casas, apartamentos, garagens, docas e oficinas, personalize interiores e gerencie propriedades abrindo pelo **Menu de Pausa > Homestead**, botão rápido em `F1` (`View + Menu`), tecla `H` a pé ou `L3 + R3` no controle.
 - **Importação de Saves & Conquistas:**
   - Tela nativa de **Conquistas** capaz de reconhecer conquistas a partir de saves pré-existentes.
-  - Importe saves e progresso de instalações anteriores de **VODKA** (`<= 0.9.2`), **larp-more-better** ou pacotes locais `.zip` durante o **Instalador**, em **`Menu AndCity > Saves > Importar save…`** (pela Tela Inicial aplica na hora sem reiniciar o executável) ou pelo overlay em **`F1 / F10 > Saves > Importar save…`**, além de exportação em `.zip` para backup.
-- **Modo Online Cooperativo & Trainer em Português:**
-  - Salas cooperativas compatíveis com **Menyoo DX12** nos relays públicos e **Trainer** traduzido para **PT-BR** com suporte a atalhos customizados em teclado e controle.
+  - Importe saves e progresso de instalações anteriores de **Clancy (`clancy-larp`)**, **Tequila (`v0.7.2`)**, **VODKA** (`<= 0.9.2`), **larp-more-better** ou pacotes locais `.zip` durante o **Instalador**, diretamente na **Criação de Perfil**, em **`Menu AndCity > Saves > Importar save…`** (pela Tela Inicial aplica na hora sem reiniciar o executável) ou pelo overlay em **`F1 / F10 > Saves > Importar save…`**, além de exportação em `.zip` para backup.
+- **Modo Online Cooperativo & Trainer (Opcional) em Português:**
+  - Salas cooperativas compatíveis com **Menyoo DX12** nos relays públicos e **Trainer** traduzido para **PT-BR** (oculto por padrão, podendo ser ativado a qualquer momento em **`Menu AndCity > Jogo > Mostrar aba Trainer`**).
 - **Controles PC Nativos, 1ª Pessoa & Haptics:**
   - Mouse e teclado nativos (**TrueKeys**), câmera livre/1ª pessoa com FOV independente a pé e em veículos, ícones dinâmicos Xbox/PlayStation, **gatilhos adaptativos e feedback háptico do DualSense** e **Impulse Triggers** no Xbox.
 
@@ -93,6 +93,6 @@ Distribuição oficial **Click-and-Play** do **GTA VI** nativo no PC com foco em
 ## Créditos & Código-Fonte
 
 - **Código-Fonte Público (GPL-3.0-or-later):** [`andsouzam/andcity-source`](https://github.com/andsouzam/andcity-source) *(engine `Darner` adaptada + código completo do launcher `GTAVI.exe`, instalador e atualizador)*.
-- **Projeto Base Principal:** **[Darner](https://git.gtahub.st/TrustNo1/Darner)** (`TrustNo1`, GPL-3.0-or-later) somado a contribuições essenciais da comunidade: **Hustler**, **tequila**, **LarpCity**, **larp**, **larp-more-better**, **TrueKeys**, **Meritline**, **WorldSmithTrainerVI**, **Menyoo DX12**, **Vodka** (`<= 0.9.2`), **vodka-fw**, **reflex2-framewarp-reshade**, **dualsense-ps5-parity**, **SAxense**, **ImpulseTriggersVI**, **Homestead (`v0.5.2`)**, **MFG-Unlocker (`v1.8.2`)**, **Vice Mapa**, **Modo VRAM (`OSPDavid/modo-vram`, MIT)** e runtimes gráficos (D3D12 Agility SDK, SDL3, NVIDIA DLSS/Streamline, AMD FSR e Intel XeSS).
+- **Projeto Base Principal:** **[Darner](https://git.gtahub.st/TrustNo1/Darner)** (`TrustNo1`, GPL-3.0-or-later) somado a contribuições essenciais da comunidade: **Hustler**, **clancy-larp** (`ka1qux`, **mandy**, **coroq**), **tequila** (`v0.7.2`), **LarpCity**, **larp**, **larp-more-better**, **TrueKeys**, **Meritline**, **WorldSmithTrainerVI**, **Menyoo DX12**, **Vodka** (`<= 0.9.2`), **vodka-fw**, **reflex2-framewarp-reshade**, **dualsense-ps5-parity**, **SAxense**, **ImpulseTriggersVI**, **Homestead (`v0.5.2`)**, **MFG-Unlocker (`v1.8.2`)**, **Vice Mapa**, **Modo VRAM (`OSPDavid/modo-vram`, MIT)** e runtimes gráficos (D3D12 Agility SDK, SDL3, NVIDIA DLSS/Streamline, AMD FSR e Intel XeSS).
 
 Consulte **[CREDITS.md](./CREDITS.md)** para todas as atribuições, links, hashes e licenças completas.
