@@ -5,6 +5,9 @@ Distribuição oficial **Click-and-Play** do **GTA VI** nativo no PC com foco em
 > [!IMPORTANT]
 > Este pacote inclui apenas o launcher (`GTAVI.exe`), os binários nativos, mods integrados e runtimes gráficos. **Os arquivos originais do jogo (~209 GB) não estão incluídos** — basta colocar a pasta `game` dentro da pasta `AndCity` (ou selecionar o local onde está `game_scarlett_master.exe` na primeira inicialização).
 
+> [!WARNING]
+> **Foco exclusivo em GPUs NVIDIA:** O **GTAVI (AndCity)** é desenvolvido e otimizado com foco total em placas de vídeo **NVIDIA** (DLSS, DLSS 5 Neural Rendering, Frame Generation, Ray Reconstruction e Reflex / Frame Warp). **Não portamos melhorias específicas nem oferecemos garantias de funcionamento ou suporte para placas AMD.**
+
 ---
 
 ## Por que usar o GTAVI (AndCity)?
