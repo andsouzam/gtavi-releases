@@ -24,10 +24,10 @@ Todos os arquivos originais do jogo ficam fora destes repositórios; abaixo est�
 - **larp-more-better**
   - Licença: `GPL-3.0-or-later`
   - Referência de integração nativa para o botão **Sair do jogo** (`EXIT_GAME`) no Menu de Pausa e base de **Raw Reflections (Beer RR)** para Ray Reconstruction (por **Beer**).
-- **tequila** (`https://github.com/recompdev/tequila`, v0.7.2 – v0.8.0, `GPL-3.0`)
-  - Referências de endereçamento de amostragem, centralização exata de analógico (`tequila 0.3.0`), separação de recursos R11G11B10 (`49973e7`), detecção/importação de saves e conquistas (`v0.7.2`), e portas da `v0.8.0` (modo **RenoDX HDR**, objetos móveis em reflexos RT a 1,0°, preset opcional **Peacerabbit** de sombras solares/noturnas nítidas `DARNER_SHADOW_FIX`, áudio surround 5.1/7.1, gatilhos DualSense no zoom do mapa, correção do watchdog climático pós-cheat, cache de texturas ainda não alocadas e guarda de raw mouse com TrueKeys).
-- **clancy-larp** por **ka1qux** (`https://github.com/ka1qux/clancy-larp`, v2.2.0 – v3.0.0, `GPL-3.0-or-later`), com patches de **mandy (`MandyFR`)** e **coroq**
-  - Correções do executável 1.0.2.1 integradas ao `darner-pc` / `darner-loader`: limpeza do pool de quadros (`frame_pools.rs`), proteção contra limites/sentinelas de esqueleto e listas (`dead_ends.rs`: `DARNER_BROKEN_HALVES`, `DARNER_LIST_SEARCH`, `DARNER_END_STOP`), guardas anti-crash e de estabilidade da `v3.0.0` (`pool_empty.rs`, `slot_pools.rs`, `vehicle_pool.rs`, `queue_put.rs`, `phase_room.rs`), sincronização de ondas e espumas na água (`water_order.rs`), inicialização nativa do **VISE** script host (`mods/vise.rs`), limite proporcional de cache DirectStorage (`room_for_textures`), resoluções adicionais `1600x900`/`3840x1080`, filtro temporal inicial de sombras RT e câmera submersa (`picture_fixes.rs`: `DARNER_FIRST_MOVE`, `DARNER_WATER_GLASS`), estabilização em dupla precisão do near-detail (`near_detail.rs`: `DARNER_STEADY_NEAR_DETAIL`), detecção de cortes de câmera e pausas para resets de Frame Generation (`DARNER_FG_HISTORY_BREAKS`) e importação de saves/conquistas.
+- **tequila** (`https://github.com/recompdev/tequila`, v0.7.2 – v0.8.1, `GPL-3.0`)
+  - Referências de endereçamento de amostragem, centralização exata de analógico (`tequila 0.3.0`), separação de recursos R11G11B10 (`49973e7`), detecção/importação de saves e conquistas (`v0.7.2`), e portas das versões `v0.8.0` – `v0.8.1` (modo **RenoDX HDR**, **Far RT Reflections** `DARNER_RT_FAR_OBJECTS` opt-in para reduzir custo de CPU, **Steady Indirect Light** revisado com limpeza de rastros, preset opcional **Peacerabbit** de sombras solares/noturnas nítidas `DARNER_SHADOW_FIX`, áudio surround 5.1/7.1, gatilhos DualSense no zoom do mapa, correção do watchdog climático pós-cheat, cache de texturas ainda não alocadas, remoção dos cortes em heaps de textura e guarda de raw mouse com TrueKeys).
+- **clancy-larp** por **ka1qux** (`https://github.com/ka1qux/clancy-larp`, v2.2.0 – v3.1.1, `GPL-3.0-or-later`), com patches de **mandy (`MandyFR`)** e **coroq**
+  - Correções do executável 1.0.2.1 integradas ao `darner-pc` / `darner-loader`: limpeza do pool de quadros (`frame_pools.rs`), proteção contra limites/sentinelas de esqueleto e listas (`dead_ends.rs`: `DARNER_BROKEN_HALVES`, `DARNER_LIST_SEARCH`, `DARNER_END_STOP`), guardas anti-crash e de estabilidade (`pool_empty.rs`, `slot_pools.rs`, `vehicle_pool.rs`, `queue_put.rs`, `phase_room.rs`, além dos guardas da `v3.1.1`: `empty_pools.rs`, `missing_link.rs`, `page_guards.rs`, `no_pages.rs`, `light_slots.rs`, `world_check.rs`, leituras escalares alinhadas e fallback seguro no carregador), sincronização de ondas e espumas na água (`water_order.rs`), inicialização nativa do **VISE** script host (`mods/vise.rs`), **Reflexos em detalhes máximos (`FullReflections`)**, limite proporcional de cache DirectStorage (`room_for_textures`), resoluções adicionais `1600x900`/`3840x1080`, filtro temporal inicial de sombras RT e câmera submersa (`picture_fixes.rs`: `DARNER_FIRST_MOVE`, `DARNER_WATER_GLASS`), estabilização em dupla precisão do near-detail (`near_detail.rs`: `DARNER_STEADY_NEAR_DETAIL`), detecção de cortes de câmera e pausas para resets de Frame Generation (`DARNER_FG_HISTORY_BREAKS`) e importação de saves/conquistas.
 - **DropItLikeItsHot** (`https://github.com/RicerBoy/DropItLikeItsHot`, `GPL-3.0-or-later`)
   - Passes extras de otimização e precisão (`fastfp`, `opt/more`, carregamentos vetoriais por `sozialamt`).
 - **funk-larp** (`funkyraptorzz` / `GIMZZY`), **SAS CNF LARP LAUNCHER** (`SASKOMANDO` / `moistman7`), **VIctory** (`Marvisak` e variantes `VIctory-xmem`, `victory-8gb`, `VIctory-Hydra`, `ReVIctory`, `DexNom`, `VIctory-RTX`, `longroad`), **VIctory Bogdy**, **VI-Patch** (`ZiZc3`), **Whiskey** (`nerofrizzy`), **larp-amd** (`iceboerg00`), **VIda-LARP** (`Zelbrad`), **XCL** (`ivall/xcl`, `GPL-2.0-only` como referência comportamental).
@@ -46,11 +46,11 @@ Todos os arquivos originais do jogo ficam fora destes repositórios; abaixo est�
 
 ## 3. Controles, Interface, Trainer, Conquistas & Online
 
-- **TrueKeys** por **FiveNine** (`https://github.com/FiveNine/truekeys`, v0.6.3, `GPL-3.0-only`)
-  - Mapeamento nativo de teclado e mouse, câmera de mouse e prompts dinâmicos na tela.
+- **TrueKeys** por **FiveNine** (`https://github.com/FiveNine/truekeys`, v0.6.3+, `GPL-3.0-only`)
+  - Mapeamento nativo de teclado e mouse, aceleração gradual (`GasRiseMs`), minijogos/armas, câmera de mouse e prompts dinâmicos na tela.
   - Recursos de terceiros incluídos via TrueKeys: ícones **Kenney** (`www.kenney.nl`, `CC0 1.0`) e glifos baseados em **DejaVu Sans Bold** (Bitstream Vera license).
-- **Meritline** por **SumoNoir (`iamdopamine`)** (`https://github.com/iamdopamine/Meritline`, commit `5659723`, `MIT`)
-  - Sistema de Conquistas, clonagem/injeção de entradas no Menu de Pausa, layout do hub, troféus, ícones de conquistas (`1.png`..`54.png`) e prompts de botões Xbox/PlayStation.
+- **Meritline** por **SumoNoir (`iamdopamine`)** (`https://github.com/iamdopamine/Meritline`, `v1.8.2`, `MIT`)
+  - Sistema de Conquistas, clonagem/injeção de entradas no Menu de Pausa, layout do hub, controle de som de navegação, catálogo oficial de conquistas (`EN`), troféus, ícones de conquistas (`1.png`..`54.png`) e prompts de botões Xbox/PlayStation.
 - **worldsmith by worldsmithh** (**WorldSmithTrainerVI**, `https://git.gtahub.st/WorldSmith/WorldSmithTrainerVI`, `GPL-3.0-or-later`)
   - *Aviso de atribuição (GPL-3.0 seção 7(b)):* **"worldsmith by worldsmithh"** e os contribuidores do `WorldSmithTrainerVI` são os autores originais das opções do trainer, métodos, assinaturas e mapeamentos de funções de script (com hashes da lista pública de natives do projeto VISE para o build 1.0.2.1). A arte/banner original do projeto WorldSmith é creditada a **Cavs** (esta interface usa o visual próprio do AndCity).
 - **Menyoo DX12** por **joeplenty** (`https://github.com/joeplenty/menyoo-dx12`, v4.1.3 / v4.3.2, `MIT`)
@@ -62,7 +62,7 @@ Todos os arquivos originais do jogo ficam fora destes repositórios; abaixo est�
 
 ## 4. Mods & Ferramentas Integradas no Pacote
 
-- **Homestead (v0.5.2)** por **seven** (`https://git.gtahub.st/seven/homestead`)
+- **Homestead (v0.5.3)** por **seven** (`https://git.gtahub.st/seven/homestead`)
   - Mod para comprar propriedades, casas, apartamentos, garagens, oficina, docas e pets, integrado nativamente em `mods/Homestead/`.
   - Créditos internos do Homestead:
     - **mod-sdk** por **jack**
