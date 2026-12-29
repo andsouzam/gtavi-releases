@@ -50,7 +50,7 @@ Distribuição oficial **Click-and-Play** do **GTA VI** nativo no PC com foco em
 - **Menu de Pausa Expandido & Saída Segura:**
   - Acesso direto no Menu de Pausa ao **`Menu AndCity`** (Tela Cheia), **`Mapa de Leonida`** (Tela Cheia), **`Conquistas`** e **`Homestead`**, retornando à pausa ao fechar (`Esc` / `B`), além da opção nativa **`Sair`** adicionada na aba *Jogo* e confirmação de saída antes de fechar.
 - **Atlas Interativo de Leonida (Tela Cheia & `F1 > Mapa`):**
-  - Mapa completo em alta resolução (Dia e Noite) com mais de **11.000 pontos de interesse**, busca instantânea, filtros por categoria, **GPS em tempo real** e **teleporte direto** para qualquer local (duplo clique no mapa ou navegação completa no controle: analógicos movem/cursor, `LT`/`RT` zoom, `LB`/`RB` categorias e setas no HUD).
+  - Mapa completo em alta resolução (Dia e Noite) com mais de **11.000 pontos de interesse** agrupados por contagem no zoom distante, exibição inteligente por proximidade no zoom próximo para navegação fluida, busca instantânea, filtros por categoria, **GPS em tempo real** e **teleporte direto** para qualquer local (duplo clique no mapa ou navegação completa no controle: analógicos movem/cursor, `LT`/`RT` zoom, `LB`/`RB` categorias e setas no HUD).
 - **Homestead v0.5.3 Nativo:**
   - Compre casas, apartamentos, garagens, docas e oficinas, personalize interiores e gerencie propriedades abrindo pelo **Menu de Pausa > Homestead**, botão rápido em `F1` (`View + Menu`), tecla `H` a pé ou `L3 + R3` no controle.
 - **Importação de Saves & Conquistas (`Meritline v1.8.2`):**
