@@ -1,6 +1,6 @@
-# Créditos, Projetos Base e Licenças — GTAVI (AndCity)
+# Créditos, Projetos Base e Licenças — Grand Theft Auto VI (Click-and-Play)
 
-O **GTAVI (AndCity)** é construído em cima do **Darner** e suas atualizações como **base principal**, reunindo e adaptando recursos de diversos projetos abertos e mods criados pela comunidade.
+O **Grand Theft Auto VI (GTAVI)** é construído em cima do **Darner** e suas atualizações como **base principal**, reunindo e adaptando recursos de diversos projetos abertos e mods criados pela comunidade.
 - **Repositório de Código-Fonte (GPL-3.0-or-later):** [`https://github.com/andsouzam/andcity-source`](https://github.com/andsouzam/andcity-source) *(código completo usado nesta distribuição, incluindo engine adaptada e launcher/instalador Click-and-Play)*.
 - **Repositório de Releases Binárias:** [`https://github.com/andsouzam/gtavi-releases`](https://github.com/andsouzam/gtavi-releases)
 
@@ -54,9 +54,9 @@ Todos os arquivos originais do jogo ficam fora destes repositórios; abaixo est�
 - **Meritline** por **SumoNoir (`iamdopamine`)** (`https://github.com/iamdopamine/Meritline`, `v1.8.2`, `MIT`)
   - Sistema de Conquistas, clonagem/injeção de entradas no Menu de Pausa, layout do hub, controle de som de navegação, catálogo oficial de conquistas (`EN`), troféus, ícones de conquistas (`1.png`..`54.png`) e prompts de botões Xbox/PlayStation.
 - **worldsmith by worldsmithh** (**WorldSmithTrainerVI**, `https://git.gtahub.st/WorldSmith/WorldSmithTrainerVI`, `GPL-3.0-or-later`)
-  - *Aviso de atribuição (GPL-3.0 seção 7(b)):* **"worldsmith by worldsmithh"** e os contribuidores do `WorldSmithTrainerVI` são os autores originais das opções do trainer, métodos, assinaturas e mapeamentos de funções de script (com hashes da lista pública de natives do projeto VISE para o build 1.0.2.1). A arte/banner original do projeto WorldSmith é creditada a **Cavs** (esta interface usa o visual próprio do AndCity).
+  - *Aviso de atribuição (GPL-3.0 seção 7(b)):* **"worldsmith by worldsmithh"** e os contribuidores do `WorldSmithTrainerVI` são os autores originais das opções do trainer, métodos, assinaturas e mapeamentos de funções de script (com hashes da lista pública de natives do projeto VISE para o build 1.0.2.1). A arte/banner original do projeto WorldSmith é creditada a **Cavs** (esta interface usa o visual próprio do **GTAVI**).
 - **Menyoo DX12** por **joeplenty** (`https://github.com/joeplenty/menyoo-dx12`, v4.1.3 / v4.3.2, `MIT`)
-  - Integração multiplayer zero-cheats (`menyoo-mp-proto` MYCP v3, `menyoo-relay` MYRL v1 e `coop-standalone` com compatibilidade entre jogadores AndCity e Menyoo DX12 nos relays públicos) e catálogo de armas do trainer.
+  - Integração multiplayer zero-cheats (`menyoo-mp-proto` MYCP v3, `menyoo-relay` MYRL v1 e `coop-standalone` com compatibilidade entre jogadores GTAVI e Menyoo DX12 nos relays públicos) e catálogo de armas do trainer.
 - **ImpulseTriggersVI** por **okone1995** (`https://github.com/okone1995/ImpulseTriggersVI`, v0.2.0, `GPL-3.0-or-later`), com contribuições/referências de **DriveLab** (`MIT`) e **gta6master** (`MIT`)
   - Feedback nos gatilhos de impulso do controle Xbox conforme tração e deslizamento das rodas.
 
@@ -81,7 +81,7 @@ Todos os arquivos originais do jogo ficam fora destes repositórios; abaixo est�
 - **VISE — VI Script Extender (`v1.2.5`)** por **letilav0 e contribuidores** (`https://github.com/letilav0/VISE`, `MIT`)
   - Runtime de scripts Luau (`vise_core.dll`, `ViceHook.dll`, `vise-luau.asi`, `vise-textures.asi`, `vise-vfs.asi` e módulos `scripts/lib/`) embutido em `mods\vise\` para habilitar os mods baseados em Luau/celular (carregado somente quando `Gráficos Avançados` está ativo).
 - **KZIOX Real 3.2** *(uso autorizado pelo criador em projeto externo)* (`https://libertycity.net/files/gta-6/252065-kziox-real-3-0.html`)
-  - Integração completa na aba **Menu AndCity >> Gráficos > Gráficos Avançados** (`Desligado` por padrão / `Modo Lite` / `Texturas Avançadas`), unindo scripts Luau + app **KZIOX REAL** no celular via **VISE v1.2.5**, download único sob demanda das 440 texturas `ambientCG` em alta definição no modo **Texturas Avançadas**, melhorias visuais nativas no motor AndCity e correção nativa de leitura em handle único (`File::some`) sem depender dos plugins externos `kz-neural.asi`, `kz-texfix.asi` ou `kz-faces-off`.
+  - Integração completa na aba **Sistema e Gráficos >> Gráficos > Gráficos Avançados** (`Desligado` por padrão / `Modo Lite` / `Texturas Avançadas`), unindo scripts Luau + app **KZIOX REAL** no celular via **VISE v1.2.5**, download único sob demanda das 440 texturas `ambientCG` em alta definição no modo **Texturas Avançadas**, melhorias visuais nativas no motor **GTAVI** e correção nativa de leitura em handle único (`File::some`) sem depender dos plugins externos `kz-neural.asi`, `kz-texfix.asi` ou `kz-faces-off`.
 
 ---
 
