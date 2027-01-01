@@ -80,8 +80,8 @@ Todos os arquivos originais do jogo ficam fora destes repositórios; abaixo est�
   - Referência de suspensão e restauração da área de trabalho/shell nativo do Windows (`explorer.exe`, Iniciar, Pesquisa e Widgets) integrada como opção **Modo VRAM** na aba **Gráficos**, com restauração automática garantida pelo jogo e pelo supervisor ao desligar ou encerrar a execução.
 - **VISE — VI Script Extender (`v1.2.5`)** por **letilav0 e contribuidores** (`https://github.com/letilav0/VISE`, `MIT`)
   - Runtime de scripts Luau (`vise_core.dll`, `ViceHook.dll`, `vise-luau.asi`, `vise-textures.asi`, `vise-vfs.asi` e módulos `scripts/lib/`) embutido em `mods\vise\` para habilitar os mods baseados em Luau/celular (carregado somente quando `Gráficos Avançados` está ativo).
-- **KZIOX Real 3.2** *(uso autorizado pelo criador em projeto externo)* (`https://libertycity.net/files/gta-6/252065-kziox-real-3-0.html`)
-  - Integração completa na aba **Sistema e Gráficos >> Gráficos > Gráficos Avançados** (`Desligado` por padrão / `Modo Lite` / `Texturas Avançadas`), unindo scripts Luau + app **KZIOX REAL** no celular via **VISE v1.2.5**, download único sob demanda das 440 texturas `ambientCG` em alta definição no modo **Texturas Avançadas**, melhorias visuais nativas no motor **GTAVI** e correção nativa de leitura em handle único (`File::some`) sem depender dos plugins externos `kz-neural.asi`, `kz-texfix.asi` ou `kz-faces-off`.
+- **KZIOX Real 3.4.2** *(uso autorizado pelo criador em projeto externo)* (`https://libertycity.net/files/gta-6/252065-kziox-real-3-0.html`)
+  - Integração completa na aba **Sistema e Gráficos >> Gráficos > Gráficos Avançados** (`Desligado` por padrão / `Modo Lite` / `Texturas Avançadas`), unindo scripts Luau + app **KZIOX REAL** no celular via **VISE v1.2.5**, plugin **`kz-neural.asi`** (`native 1`, Smart FPS e correção de FG 3x+), download único sob demanda das **461 texturas `ambientCG`** em alta definição no modo **Texturas Avançadas**, melhorias visuais nativas no motor **GTAVI** e correção nativa de leitura em handle único (`File::some`) sem depender dos plugins externos `kz-texfix.asi` ou `kz-faces-off`.
 
 ---
 
